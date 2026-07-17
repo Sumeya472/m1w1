@@ -62,6 +62,3 @@ Account is healthy.
 Transactions after adding coffee: 6
 ```
 
-## Author
-
-**Sumeya Seid**
